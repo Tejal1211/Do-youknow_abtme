@@ -1,14 +1,3 @@
-# Welcome to your Lovable project
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -41,9 +30,6 @@ bun run dev        # http://localhost:8080
 bun run test       # contact form rule tests
 ```
 
-### Deploy
-
-Publish from the Lovable editor (Publish button). The contact form needs the Lovable Cloud backend this project is connected to.
 
 ### Editing content
 
@@ -54,4 +40,4 @@ Publish from the Lovable editor (Publish button). The contact form needs the Lov
 
 ### Contact form
 
-Messages are validated in the browser and on the server, stored in the `contact_submissions` table, and a notification email is sent to the project's owner. A hidden field and a minimum fill time filter out bots. Secrets (`LOVABLE_API_KEY`, backend service key) are provided by Lovable Cloud and are never in the repository.
+Messages are validated in the browser and on the server, stored in the `contact_submissions` table, and a notification email is sent to the project's owner. A hidden field and a minimum fill time filter out bots. 
